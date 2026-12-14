@@ -8,9 +8,9 @@
 [English summary](#english-summary) · [開発の記録](#開発の記録) · [プロフィール](https://github.com/August1ne-zzy)
 
 <p>
-  <img src="https://raw.githubusercontent.com/August1ne-zzy/August1ne-zzy/main/docs/fresh-resident/stock.png" width="30%" alt="冷蔵・冷凍の食材と保管日数を一覧表示する画面">
-  <img src="https://raw.githubusercontent.com/August1ne-zzy/August1ne-zzy/main/docs/fresh-resident/review.png" width="30%" alt="模擬レシートから読み取った32品のうち登録する品目を選ぶ画面">
-  <img src="https://raw.githubusercontent.com/August1ne-zzy/August1ne-zzy/main/docs/fresh-resident/add.png" width="30%" alt="よく買う食材と同名の在庫を確認できる手入力画面">
+  <img src="screens/stock.png" width="30%" alt="冷蔵・冷凍の食材と保管日数を一覧表示する画面">
+  <img src="screens/review.png" width="30%" alt="模擬レシートから読み取った32品のうち登録する品目を選ぶ画面">
+  <img src="screens/add.png" width="30%" alt="よく買う食材と同名の在庫を確認できる手入力画面">
 </p>
 
 左から在庫一覧、読み取り結果の確認、手入力。開発中の各バージョンで撮影した中国語 UI です。画面にはテスト用データを使用しています。
